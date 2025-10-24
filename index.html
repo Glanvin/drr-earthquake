@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="slide.js" defer></script>
+    <script src="hover.js" defer></script>
+    <title>Earthquake Expo</title>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header-section">
+        <h1 class="main-title">
+            <svg fill="#000000" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink" width="800px" height="800px" viewBox="0 0 59.113 59.113"
+                xml:space="preserve">
+                <g>
+                    <path
+                        d="M17.533,13.338V5.542h-2.425V1.667H11.47v3.875H9.045v7.797H6.164v45.775h14.249V13.338H17.533z M9.373,50.021H7.554   v-3.791h1.819V50.021z M9.373,43.752H7.554v-3.79h1.819V43.752z M9.373,37.488H7.554v-3.791h1.819V37.488z M9.373,31.224H7.554   v-3.79h1.819V31.224z M9.373,24.959H7.554v-3.79h1.819V24.959z M9.373,18.795H7.554v-3.79h1.819V18.795z M12.48,50.021h-1.819   v-3.791h1.819V50.021z M12.48,43.752h-1.819v-3.79h1.819V43.752z M12.48,37.488h-1.819v-3.791h1.819V37.488z M12.48,31.224h-1.819   v-3.79h1.819V31.224z M12.48,24.959h-1.819v-3.79h1.819V24.959z M12.48,18.795h-1.819v-3.79h1.819V18.795z M12.48,11.217h-1.819   v-3.79h1.819V11.217z M15.586,50.021h-1.819v-3.791h1.819V50.021z M15.586,43.752h-1.819v-3.79h1.819V43.752z M15.586,37.488   h-1.819v-3.791h1.819V37.488z M15.586,31.224h-1.819v-3.79h1.819V31.224z M15.586,24.959h-1.819v-3.79h1.819V24.959z    M15.586,18.795h-1.819v-3.79h1.819V18.795z M15.586,11.217h-1.819v-3.79h1.819V11.217z M18.694,50.021h-1.818v-3.791h1.818V50.021   z M18.694,43.752h-1.818v-3.79h1.818V43.752z M18.694,37.488h-1.818v-3.791h1.818V37.488z M18.694,31.224h-1.818v-3.79h1.818   V31.224z M18.694,24.959h-1.818v-3.79h1.818V24.959z M18.694,18.795h-1.818v-3.79h1.818V18.795z" />
+                    <path
+                        d="M43.249,6.668V0H31.426v12.126h9.701v46.987h2.122h9.701V6.668H43.249z M41.381,10.004h-8.085V7.427h8.085V10.004z    M41.381,4.85h-8.085V2.272h8.085V4.85z M50.931,50.93h-8.085v-2.578h8.085V50.93z M50.931,45.093h-8.085v-2.578h8.085V45.093z    M50.931,39.258h-8.085V36.68h8.085V39.258z M50.931,33.422h-8.085v-2.579h8.085V33.422z M50.931,27.586h-8.085v-2.577h8.085   V27.586z M50.931,21.751h-8.085v-2.577h8.085V21.751z M50.931,15.915h-8.085v-2.577h8.085V15.915z" />
+                    <path
+                        d="M23.141,13.338v45.775h16.977V13.338H23.141z M27.877,54.236h-1.819v-3.79h1.819V54.236z M27.877,47.39h-1.819v-3.788   h1.819V47.39z M27.877,40.546h-1.819v-3.789h1.819V40.546z M27.877,33.699h-1.819v-3.79h1.819V33.699z M27.877,26.853h-1.819v-3.79   h1.819V26.853z M27.877,20.007h-1.819v-3.79h1.819V20.007z M30.984,54.236h-1.819v-3.79h1.819V54.236z M30.984,47.39h-1.819v-3.788   h1.819V47.39z M30.984,40.546h-1.819v-3.789h1.819V40.546z M30.984,33.699h-1.819v-3.79h1.819V33.699z M30.984,26.853h-1.819v-3.79   h1.819V26.853z M30.984,20.007h-1.819v-3.79h1.819V20.007z M34.092,54.236h-1.819v-3.79h1.819V54.236z M34.092,47.39h-1.819v-3.788   h1.819V47.39z M34.092,40.546h-1.819v-3.789h1.819V40.546z M34.092,33.699h-1.819v-3.79h1.819V33.699z M34.092,26.853h-1.819v-3.79   h1.819V26.853z M34.092,20.007h-1.819v-3.79h1.819V20.007z M37.199,54.236H35.38v-3.79h1.819V54.236z M37.199,47.39H35.38v-3.788   h1.819V47.39z M37.199,40.546H35.38v-3.789h1.819V40.546z M37.199,33.699H35.38v-3.79h1.819V33.699z M37.199,26.853H35.38v-3.79   h1.819V26.853z M37.199,20.007H35.38v-3.79h1.819V20.007z" />
+                </g>
+            </svg>
+            Earthquake Expo
+        </h1>
+        <p class="main-subtitle">BSIT-1B Group 4</p>
+    </header>
+
+    <main class="container">
+        <!-- Before Category -->
+        <section class="category-section">
+            <div class="category-header">
+                <div class="category-icon">
+                    <span class="material-symbols-outlined">schedule</span>
+                </div>
+                <h2 class="category-title">Before an Earthquake</h2>
+            </div>
+
+            <div class="bento-grid before-grid">
+                <article class="article-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <span class="material-symbols-outlined">info</span>
+                        </div>
+                        <h3 class="card-title">What is an Earthquake?</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>
+                            An earthquake is the shaking of the ground caused by a sudden movement of rocks deep below
+                            the Earth's surface. It can cause damage to buildings, roads, and even loss of life — that's
+                            why preparedness is essential.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <span class="material-symbols-outlined">science</span>
+                        </div>
+                        <h3 class="card-title">How do Earthquakes Happen?</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>
+                            Earthquakes occur due to the sudden release of energy in the Earth's lithosphere, causing
+                            the ground to shake. This energy is usually released along fault lines when tectonic plates
+                            grind against each other. Earthquakes can also be triggered by volcanic activity or man-made
+                            causes such as mining or nuclear tests.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <span class="material-symbols-outlined">category</span>
+                        </div>
+                        <h3 class="card-title">Types of Earthquakes</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>There are different types of earthquakes, including:</p>
+                        <ul>
+                            <li><strong>Tectonic Earthquakes:</strong> The most common type, occurring when tectonic
+                                plates move.</li>
+                            <li><strong>Volcanic Earthquakes:</strong> Caused by volcanic activity, these are often
+                                localized.</li>
+                            <li><strong>Collapse Earthquakes:</strong> Small quakes triggered by the collapse of caves
+                                or mines.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <span class="material-symbols-outlined">emergency</span>
+                        </div>
+                        <h3 class="card-title">How to Prepare</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>Being prepared can save lives. Here are some steps you can take:</p>
+                        <ul>
+                            <li>Secure heavy furniture and objects that might fall during shaking.</li>
+                            <li>Have an emergency kit with essentials like food, water, and first-aid supplies.</li>
+                            <li>Know the evacuation routes and have a communication plan with your family.</li>
+                            <li>Take part in earthquake drills regularly to practice what to do during a quake.</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- During Category -->
+        <section class="category-section">
+            <div class="category-header">
+                <div class="category-icon">
+                    <span class="material-symbols-outlined">warning</span>
+                </div>
+                <h2 class="category-title">During an Earthquake</h2>
+            </div>
+
+            <div class="bento-grid during-grid">
+                <article class="article-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <span class="material-symbols-outlined">back_hand</span>
+                        </div>
+                        <h3 class="card-title">Drop, Cover, and Hold On</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>
+                            The most important action during an earthquake is to <strong>Drop, Cover, and Hold
+                                On</strong>. Drop to the ground, take cover under sturdy furniture like a desk or table,
+                            and hold on until the shaking stops. This protects you from falling objects and debris.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <span class="material-symbols-outlined">psychology</span>
+                        </div>
+                        <h3 class="card-title">Stay Calm and Aware</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>
+                            During the earthquake, remain calm and be aware of your surroundings. Do not run outside or
+                            to other rooms. Stay where you are until the shaking stops. Be prepared for aftershocks,
+                            which can occur minutes, hours, or even days after the initial quake.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <span class="material-symbols-outlined">nature</span>
+                        </div>
+                        <h3 class="card-title">If You're Outside</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>
+                            If you are outside during an earthquake, move quickly to an open area away from buildings,
+                            trees, power lines, and streetlights. Stay there until the shaking stops.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <span class="material-symbols-outlined">directions_car</span>
+                        </div>
+                        <h3 class="card-title">If You're in a Vehicle</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>
+                            If you are driving, pull over to a safe location away from overpasses, bridges, power lines,
+                            and buildings. Stay inside your vehicle with your seatbelt fastened until the shaking stops.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- After Category -->
+        <section class="category-section">
+            <div class="category-header">
+                <div class="category-icon">
+                    <span class="material-symbols-outlined">health_and_safety</span>
+                </div>
+                <h2 class="category-title">After an Earthquake</h2>
+            </div>
+
+            <div class="bento-grid after-grid">
+                <article class="article-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <span class="material-symbols-outlined">medical_services</span>
+                        </div>
+                        <h3 class="card-title">Check for Injuries</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>
+                            After the shaking stops, check yourself and others for injuries. Provide first aid if
+                            needed. Look for hazards such as gas leaks, damaged electrical wiring, or structural damage.
+                            If you smell gas or suspect a leak, evacuate immediately and notify authorities.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <span class="material-symbols-outlined">vibration</span>
+                        </div>
+                        <h3 class="card-title">Expect Aftershocks</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>
+                            Aftershocks are smaller earthquakes that follow the main quake and can cause additional
+                            damage. Be prepared to Drop, Cover, and Hold On again. Aftershocks can occur for days,
+                            weeks, or even months after the initial earthquake.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <span class="material-symbols-outlined">home</span>
+                        </div>
+                        <h3 class="card-title">Inspect Your Home</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>
+                            Carefully inspect your home for damage. Check the foundation, walls, and roof for cracks or
+                            structural issues. If your home is unsafe, evacuate and stay elsewhere. Document damage with
+                            photos for insurance purposes.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="article-card">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <span class="material-symbols-outlined">newsmode</span>
+                        </div>
+                        <h3 class="card-title">Stay Informed</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>
+                            Listen to local emergency broadcasts for information and instructions. Use text messages or
+                            social media to communicate with family. Follow official guidance for evacuation, shelter,
+                            and recovery efforts.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
